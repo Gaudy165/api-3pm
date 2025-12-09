@@ -1,0 +1,21 @@
+:host-context(.dark) table {
+  background-color: #011640 !important;
+  color: #f0f8ff !important;
+}
+:host-context(.dark) thead {
+  background-color: #010a26 !important;
+  color: #b6d6f2 !important;
+}
+:host-context(.dark) tr {
+  border-color: #011640 !important;
+}
+:host-context(.dark) tr:hover {
+  background-color: #01164070 !important;
+}
+:host-context(.dark) a {
+  background-color: #b6d6f2 !important;
+  color: #010a26 !important;
+}
+:host-context(.dark) a:hover {
+  background-color: #f0f8ff !important;
+}

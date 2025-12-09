@@ -1,0 +1,33 @@
+<div class="flex items-center justify-between mb-4">
+  <!-- Tombol Kembali -->
+  <a
+    routerLink="/dashboard/equipment"
+    role="link"
+    tabindex="0"
+    class="inline-flex items-center gap-2 text-gray-700 hover:text-blue-600 font-medium transition cursor-pointer"
+  >
+    <span class="text-xl">←</span>
+    <span>Kembali ke Daftar Equipment</span>
+  </a>
+
+  <!-- Judul Halaman -->
+  <h2 class="text-xl font-semibold text-gray-900">Daftar Notifikasi</h2>
+</div>
+
+<div class="space-y-3">
+  @if (notifications.length === 0) {
+    <div class="text-gray-500 text-sm">Tidak ada notifikasi.</div>
+  } @else {
+    <ul class="space-y-2">
+      @for (notif of notifications; track notif.id) {
+        <li class="border border-gray-200 p-4 rounded-lg bg-white shadow-sm">
+          <p class="font-semibold text-gray-800">{{ notif.title }}</p>
+          <p class="text-sm text-gray-700">{{ notif.message }}</p>
+          <small class="text-xs text-gray-400 block mt-1">
+            {{ notif.createDate }}
+          </small>
+        </li>
+      }
+    </ul>
+  }
+</div>

@@ -1,1 +1,33 @@
-/* You can add global styles to this file, and also import other style files */
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+/* Dark Mode */
+@custom-variant dark (&:where(.dark, .dark *));
+/* Tailwind CSS */
+@import "tailwindcss";
+/* Color Theme */
+@theme {
+  --alice-blue: #f0f8ff;
+  --navy: #011640;
+  --dark-blue: #010a26;
+  --red-velvet: #e83338;
+  --faded-blue: #b6d6f2;
+}
+/* Jakarta Sans Font */
+.plus-jakarta-sans {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.background {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    125% 125% at -2% 101%,
+  #011640 10.5%,
+  #010a26 16%,
+  #e83338 25%,
+  #b6d6f2 40%,
+  #f0f8ff 65%,
+  #b6d6f2 85%,
+  #f0f8ff 100%
+  );
+}
